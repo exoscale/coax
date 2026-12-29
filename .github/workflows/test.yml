@@ -17,7 +17,7 @@ jobs:
           architecture: 'x64'
 
       - name: Install clojure tools
-        uses: DeLaGuardo/setup-clojure@13.7.0
+        uses: DeLaGuardo/setup-clojure@13.8.0
         with:
           bb: latest          
           cli: 1.11.1.1182
